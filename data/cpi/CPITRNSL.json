@@ -3827,7 +3827,11 @@
     {
       "date": "2026-09-01",
       "value": 294.909
+    },
+    {
+      "date": "2026-10-01",
+      "value": 295.893
     }
   ],
-  "contentHash": "de7470526e16f4d2ce2ec914bde0a08d35e99127aa1ed418de27757d9554a15c"
+  "contentHash": "5fb4a3050ec64b45359a48234cec261c79d02937b8c1dd7e3706611029c0cfda"
 }

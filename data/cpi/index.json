@@ -6,9 +6,9 @@
       "category": "all-items",
       "base": "series-specific index",
       "startDate": "1947-01-01",
-      "endDate": "2026-09-01",
-      "pointCount": 956,
-      "contentHash": "0c76b263e5e0130849df079f738cf153474f9e3bf04d1ffdc197ce868b5c5722"
+      "endDate": "2026-10-01",
+      "pointCount": 957,
+      "contentHash": "44cecf3c1503f5ca0775a9a58ec11f17bf0cc0d0a26ed6bde40e5c48250e747c"
     },
     {
       "seriesId": "CPIUFDSL",
@@ -16,9 +16,9 @@
       "category": "food",
       "base": "series-specific index",
       "startDate": "1947-01-01",
-      "endDate": "2026-09-01",
-      "pointCount": 956,
-      "contentHash": "209dfdda42c7ab3a45c31bc5fdbdde3ffee05535ebb87f8acbe5ee8d9d624176"
+      "endDate": "2026-10-01",
+      "pointCount": 957,
+      "contentHash": "1d30b39428d66117d1007c22e390ca1347e6751b0e4822e9cce885cdd440e838"
     },
     {
       "seriesId": "CPIHOSSL",
@@ -26,9 +26,9 @@
       "category": "housing",
       "base": "series-specific index",
       "startDate": "1967-01-01",
-      "endDate": "2026-09-01",
-      "pointCount": 716,
-      "contentHash": "f1f282b095de0625fc63f113e973181a6904317cfc4eabfa302537a3016df580"
+      "endDate": "2026-10-01",
+      "pointCount": 717,
+      "contentHash": "293df00229f483d9f0dc38f1eaaae09a6a4293327d8d7c8b60724d8e67219ac4"
     },
     {
       "seriesId": "CPITRNSL",
@@ -36,9 +36,9 @@
       "category": "transportation",
       "base": "series-specific index",
       "startDate": "1947-01-01",
-      "endDate": "2026-09-01",
-      "pointCount": 956,
-      "contentHash": "de7470526e16f4d2ce2ec914bde0a08d35e99127aa1ed418de27757d9554a15c"
+      "endDate": "2026-10-01",
+      "pointCount": 957,
+      "contentHash": "5fb4a3050ec64b45359a48234cec261c79d02937b8c1dd7e3706611029c0cfda"
     },
     {
       "seriesId": "CPIMEDSL",
@@ -46,9 +46,9 @@
       "category": "medical-care",
       "base": "series-specific index",
       "startDate": "1947-01-01",
-      "endDate": "2026-09-01",
-      "pointCount": 956,
-      "contentHash": "397f201c78261376b8f4903c9655dc8e1ffbae40bbaad0f32a45daa8e87356d3"
+      "endDate": "2026-10-01",
+      "pointCount": 957,
+      "contentHash": "326e9405501ac1a27314ffe5d36f71f8ba0fa65ccd5dc7b4f2afef8f280fde57"
     },
     {
       "seriesId": "CPIAPPSL",
@@ -56,9 +56,9 @@
       "category": "apparel",
       "base": "series-specific index",
       "startDate": "1947-01-01",
-      "endDate": "2026-09-01",
-      "pointCount": 956,
-      "contentHash": "1fa84c716497352059e162890430d22d98df279a6df50bbf99b42826db5caa8b"
+      "endDate": "2026-10-01",
+      "pointCount": 957,
+      "contentHash": "0d75ddc36dcb533e4360ac9e2164d8f8886c5569fec3cfdffe2eab9eabff75a5"
     },
     {
       "seriesId": "CPIRECSL",
@@ -66,9 +66,9 @@
       "category": "recreation",
       "base": "series-specific index",
       "startDate": "1993-01-01",
-      "endDate": "2026-09-01",
-      "pointCount": 404,
-      "contentHash": "7994900ffedfa1a92149a744f97ca2a46c72833941ed2e2c67ffa086015a319d"
+      "endDate": "2026-10-01",
+      "pointCount": 405,
+      "contentHash": "75210a66c9d8b3848dce57d885b009d20300ca291acb74ab70630d993dab7542"
     },
     {
       "seriesId": "CPIEDUSL",
@@ -76,9 +76,9 @@
       "category": "education-communication",
       "base": "series-specific index",
       "startDate": "1993-01-01",
-      "endDate": "2026-09-01",
-      "pointCount": 404,
-      "contentHash": "2910092720d378a22f1ebc2dfb5bebd77cb491ca28bf470da5604dc2d2acfe24"
+      "endDate": "2026-10-01",
+      "pointCount": 405,
+      "contentHash": "a20282e4f936e4fd9f451fe849a50f90faa56fc06728247ae828536338ae2642"
     },
     {
       "seriesId": "CPIENGSL",
@@ -86,12 +86,12 @@
       "category": "energy",
       "base": "series-specific index",
       "startDate": "1957-01-01",
-      "endDate": "2026-09-01",
-      "pointCount": 836,
-      "contentHash": "e634c673090bee4be544be4a57d43a923d61985434e331d3fd9df515f62e0c77"
+      "endDate": "2026-10-01",
+      "pointCount": 837,
+      "contentHash": "bc62cf88c8244a8128c1728e7ea9826d63f36a1b06ecd3e620db10957c915095"
     }
   ],
   "coverageStart": "1947-01-01",
-  "coverageEnd": "2026-09-01",
-  "lastSyncedAt": "2026-11-09T14:51:24.247Z"
+  "coverageEnd": "2026-10-01",
+  "lastSyncedAt": "2026-11-16T14:27:31.508Z"
 }
